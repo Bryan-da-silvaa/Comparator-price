@@ -1,0 +1,13 @@
+Site:
+  Name:
+    rueDuCommerce: 'https://www.rueducommerce.fr/r/'
+    Amazon: 'https://www.amazon.fr/s?k='
+    Fnac: 'https://www.fnac.com/SearchResult/ResultList.aspx?Search='
+    Cdiscount: 'https://www.cdiscount.com/search/10/'
+
+No_found:
+  title: "No Title Found"
+  description: "No Description Found"
+  link: "No Link Found"
+  image: "No Image Found"
+  price: "No Price Found"
